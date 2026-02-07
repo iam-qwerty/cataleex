@@ -44,8 +44,8 @@ const TeamSection = () => {
               <GlassCard className="p-6 text-center">
                 <div className="mb-6 w-32 h-32 mx-auto relative">
                   <div className="rounded-full overflow-hidden w-full h-full neon-border p-0.5">
-                    <Image 
-                      src={member.avatar} 
+                    <Image
+                      src={member.avatar}
                       alt={member.name}
                       fill
                       className="rounded-full w-full h-full object-cover"
@@ -53,14 +53,14 @@ const TeamSection = () => {
                   </div>
                   <div className="absolute inset-0 rounded-full glow-effect"></div>
                 </div>
-                
+
                 <h3 className="text-xl font-bold mb-1 text-white">{member.name}</h3>
                 <p className="text-neon-blue mb-3">{member.role}</p>
                 <p className="text-gray-300 text-sm">{member.bio}</p>
-                
+
                 <div className="mt-4 flex justify-center gap-3">
-                  <motion.a 
-                    href="#" 
+                  <motion.a
+                    href="https://www.linkedin.com/in/oladotun-akangbe-8a1300145/"
                     className="text-gray-400 hover:text-neon-purple transition-colors"
                     whileHover={{ scale: 1.2 }}
                   >
@@ -70,8 +70,8 @@ const TeamSection = () => {
                       <circle cx="4" cy="4" r="2"></circle>
                     </svg>
                   </motion.a>
-                  <motion.a 
-                    href="#" 
+                  <motion.a
+                    href="https://x.com/dotunwilfred"
                     className="text-gray-400 hover:text-neon-blue transition-colors"
                     whileHover={{ scale: 1.2 }}
                   >
@@ -85,7 +85,7 @@ const TeamSection = () => {
           ))}
         </div>
       </div>
-      
+
       {/* Decorative elements */}
       <div className="absolute top-1/4 -left-10 w-40 h-40 rounded-full bg-neon-blue opacity-30 blur-3xl" />
       <div className="absolute bottom-1/3 -right-10 w-64 h-64 rounded-full bg-neon-purple opacity-20 blur-3xl" />

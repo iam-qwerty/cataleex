@@ -21,7 +21,7 @@ export default function Footer() {
                 { href: '#', icon: 'M23 3a10.9 10.9…' /* twitter */ },
                 { href: '#', icon: 'M16 8a6 6…' /* fb */ },
                 { href: '#', icon: 'M2 2h20…' /* insta */ },
-                { href: '#', icon: 'M18 2h-3…' /* linkedin */ },
+                { href: 'https://www.linkedin.com/in/oladotun-akangbe-8a1300145/', icon: 'M18 2h-3…' /* linkedin */ },
               ].map(({ href, icon }, i) => (
                 <Link
                   key={i}
@@ -49,7 +49,7 @@ export default function Footer() {
           <div>
             <h3 className="text-white font-bold mb-4">Services</h3>
             <ul className="space-y-2">
-              {['Community Growth','Influencer Marketing','Token Design','Social Strategy','DAO Governance'].map((s) => (
+              {['Community Growth', 'Influencer Marketing', 'Token Design', 'Social Strategy', 'DAO Governance'].map((s) => (
                 <li key={s}>
                   <Link href="#" className="text-gray-400 hover:text-neon-blue transition-all">
                     {s}
@@ -63,7 +63,7 @@ export default function Footer() {
           <div>
             <h3 className="text-white font-bold mb-4">Company</h3>
             <ul className="space-y-2">
-              {['About Us','Case Studies','Blog','Careers','Contact'].map((c) => (
+              {['About Us', 'Case Studies', 'Blog', 'Careers', 'Contact'].map((c) => (
                 <li key={c}>
                   <Link href="#" className="text-gray-400 hover:text-neon-blue transition-all">
                     {c}
@@ -113,7 +113,7 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 md:flex-row">
           <p className="text-gray-500">© 2025 Web3Grow. All rights reserved.</p>
           <div className="flex gap-6">
-            {['Privacy Policy','Terms of Service','Cookie Policy'].map((t) => (
+            {['Privacy Policy', 'Terms of Service', 'Cookie Policy'].map((t) => (
               <Link
                 key={t}
                 href="#"
